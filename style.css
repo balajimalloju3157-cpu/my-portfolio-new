@@ -883,6 +883,10 @@ section {
     background: linear-gradient(135deg, rgba(236, 72, 153, 0.2) 0%, rgba(139, 92, 246, 0.1) 100%);
 }
 
+.bg-gradient-teal {
+    background: linear-gradient(135deg, rgba(20, 184, 166, 0.2) 0%, rgba(59, 130, 246, 0.1) 100%);
+}
+
 /* Terminal Mock representation */
 .terminal-mock {
     width: 100%;
@@ -991,6 +995,39 @@ section {
     font-weight: 700;
 }
 
+.skillsync-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.8rem;
+}
+
+.sync-pill {
+    font-family: 'Fira Code', monospace;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+}
+
+.sync-matched {
+    background: rgba(20, 184, 166, 0.15);
+    border: 1px solid rgba(20, 184, 166, 0.35);
+    color: var(--accent-teal);
+}
+
+.sync-partial {
+    background: rgba(59, 130, 246, 0.15);
+    border: 1px solid rgba(59, 130, 246, 0.35);
+    color: var(--accent-blue);
+}
+
+.sync-missing {
+    background: rgba(236, 72, 153, 0.15);
+    border: 1px solid rgba(236, 72, 153, 0.35);
+    color: var(--accent-pink);
+}
+
 /* Project Content Details */
 .project-content {
     padding: 3rem;
@@ -1010,6 +1047,7 @@ section {
 
 .tag-violet { color: var(--accent-violet); }
 .tag-pink { color: var(--accent-pink); }
+.tag-teal { color: var(--accent-teal); }
 
 .project-title {
     font-size: 2rem;
@@ -1064,8 +1102,9 @@ section {
 
 .project-actions {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 1.5rem;
+    gap: 1rem 1.5rem;
 }
 
 .demo-badge {
