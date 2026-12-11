@@ -7,9 +7,14 @@
     "dev": "node server.ts",
     "start": "node server.ts",
     "build": "node --check server.ts && node --check script.js && node build.mjs",
-    "lint": "node --check server.ts && node --check script.js && node --check build.mjs"
+    "lint": "tsc --noEmit && node --check server.ts && node --check script.js && node --check build.mjs"
   },
   "dependencies": {
     "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
   }
 }
