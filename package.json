@@ -4,10 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node server.js",
-    "start": "node server.js",
-    "build": "node --check server.js && node --check script.js",
-    "lint": "node --check server.js && node --check script.js"
+    "dev": "node server.ts",
+    "start": "node server.ts",
+    "build": "node --check server.ts && node --check script.js && node build.mjs",
+    "lint": "node --check server.ts && node --check script.js && node --check build.mjs"
   },
   "dependencies": {
     "express": "^5.3.0"

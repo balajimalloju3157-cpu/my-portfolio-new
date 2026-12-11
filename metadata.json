@@ -1,5 +1,8 @@
 {
   "name": "Malloju Balaji | Portfolio",
   "description": "Portfolio of Malloju Balaji, an AI & ML student at Reva University. Specializing in Python, C, Machine Learning, Natural Language Processing, and Data Analysis.",
-  "requestFramePermissions": []
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }

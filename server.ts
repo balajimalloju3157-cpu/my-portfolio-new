@@ -1,4 +1,5 @@
 import express from 'express';
+import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
@@ -9,10 +10,16 @@ const app = express();
 const PORT = Number(process.env.PORT) || 3000;
 const HOST = '0.0.0.0';
 
-app.use(express.static(__dirname));
+const distDir = path.join(__dirname, 'dist');
+const staticDir = fs.existsSync(path.join(distDir, 'index.html')) ? distDir : __dirname;
 
-app.use((req, res) => {
-  res.sendFile(path.join(__dirname, 'index.html'));
+app.use(express.static(staticDir));
+if (staticDir !== __dirname) {
+  app.use(express.static(__dirname));
+}
+
+app.use((_req, res) => {
+  res.sendFile(path.join(staticDir, 'index.html'));
 });
 
 app.listen(PORT, HOST, () => {
